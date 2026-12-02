@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antsrodentsleaguecity.com/sitemap.xml
